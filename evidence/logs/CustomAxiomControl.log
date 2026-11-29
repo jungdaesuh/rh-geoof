@@ -1,0 +1,1 @@
+checks/CustomAxiomControl.lean:9:0: error: Forbidden axiom CustomAxiomControl.unauthorizedAxiom in CustomAxiomControl.usesUnauthorized

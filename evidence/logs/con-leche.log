@@ -1,0 +1,108 @@
+con-leche: reading Challenge
+con-leche: read: tracing the import closure t=0.0s RSS=0.01G
+con-leche: read: loading 10499 modules t=1.5s RSS=0.02G
+con-leche: read: merging the constants of 10499 modules t=11.7s RSS=2.45G
+con-leche: read: checking the blocks of 771139 constants t=12.5s RSS=2.49G
+con-leche: read: emitting records from 5 constants t=13.0s RSS=2.50G
+con-leche: reading Main
+con-leche: read: tracing the import closure t=0.0s RSS=2.53G
+con-leche: read: loading 186261 modules t=34.0s RSS=2.61G
+con-leche: read: loaded 1 modules (0%), 158 constants t=34.3s RSS=2.63G
+con-leche: read: loaded 34708 modules (18%), 1306800 constants t=64.3s RSS=8.88G
+con-leche: read: loaded 84284 modules (45%), 1833133 constants t=94.3s RSS=14.21G
+con-leche: read: loaded 125761 modules (67%), 2239698 constants t=124.3s RSS=19.83G
+con-leche: read: loaded 171020 modules (91%), 2595491 constants t=154.3s RSS=24.05G
+con-leche: read: merging the constants of 186261 modules t=188.0s RSS=25.44G
+con-leche: read: checking the blocks of 2701784 constants t=193.3s RSS=25.55G
+con-leche: read: emitting records from 51688 constants t=195.6s RSS=25.61G
+con-leche: checking: 1477666 declarations on 14 workers t=308.7s
+con-leche: check 116154 (7%) t=338.7s busy=13/14
+con-leche: check 170898 (11%) t=368.7s busy=13/14
+con-leche: check 212992 (14%) t=398.7s busy=13/14
+con-leche: check 244930 (16%) t=428.7s busy=13/14, oldest theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226691) 17.380s
+con-leche: check 282638 (19%) t=458.7s busy=13/14
+con-leche: check 293297 (19%) t=488.7s busy=13/14, oldest theorem GlobalTheory.Reg.exists_scharts_of_covers (#285911) 24.085s
+con-leche: check 310521 (21%) t=518.7s busy=13/14
+con-leche: check 339230 (22%) t=548.7s busy=13/14
+con-leche: check 360824 (24%) t=578.7s busy=13/14
+con-leche: check 377007 (25%) t=608.7s busy=13/14
+con-leche: check 402667 (27%) t=638.7s busy=13/14
+con-leche: check 424461 (28%) t=668.7s busy=13/14
+con-leche: check 447150 (30%) t=698.7s busy=13/14
+con-leche: check 468890 (31%) t=728.7s busy=13/14
+con-leche: check 487117 (32%) t=758.7s busy=13/14
+con-leche: check 512992 (34%) t=788.7s busy=13/14
+con-leche: check 530765 (35%) t=818.7s busy=13/14
+con-leche: check 548319 (37%) t=848.7s busy=13/14
+con-leche: check 568590 (38%) t=878.7s busy=13/14
+con-leche: check 592972 (40%) t=908.7s busy=13/14, oldest theorem GlobalTheory.PrimeRecip.table_ok._proof_1_1 (#582148) 16.093s
+con-leche: check 620167 (41%) t=938.7s busy=13/14, oldest theorem PI.PC.loop_run._proof_1_1 (#583047) 45.431s
+con-leche: check 631354 (42%) t=968.7s busy=13/14, oldest theorem GlobalTheory.TopVal.LevTw.levRead_twArgs (#626408) 10.253s
+con-leche: check 649990 (43%) t=998.7s busy=13/14
+con-leche: check 677695 (45%) t=1028.7s busy=12/14
+con-leche: check 713974 (48%) t=1058.7s busy=13/14
+con-leche: check 749183 (50%) t=1088.7s busy=13/14
+con-leche: check 778617 (52%) t=1118.7s busy=13/14
+con-leche: check 798495 (54%) t=1148.7s busy=13/14
+con-leche: check 816457 (55%) t=1178.7s busy=13/14
+con-leche: check 838101 (56%) t=1208.7s busy=13/14
+con-leche: check 850645 (57%) t=1238.7s busy=13/14, oldest theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#840789) 22.326s
+con-leche: check 867710 (58%) t=1268.7s busy=13/14
+con-leche: check 877668 (59%) t=1298.7s busy=13/14, oldest theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#873430) 15.361s
+con-leche: check 889894 (60%) t=1328.7s busy=13/14, oldest theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#873430) 45.378s
+con-leche: check 903786 (61%) t=1358.7s busy=13/14
+con-leche: check 917329 (62%) t=1388.7s busy=13/14, oldest theorem GlobalTheory.Mem.R3.SelC.args_pinned_heq_zsOf_mem_eq (#910459) 20.462s
+con-leche: check 937604 (63%) t=1418.7s busy=13/14
+con-leche: check 951345 (64%) t=1448.7s busy=13/14
+con-leche: check 985010 (66%) t=1478.7s busy=13/14
+con-leche: check 1016277 (68%) t=1508.7s busy=13/14
+con-leche: check 1048581 (70%) t=1538.7s busy=13/14
+con-leche: check 1079762 (73%) t=1568.7s busy=13/14
+con-leche: check 1099885 (74%) t=1598.8s busy=13/14
+con-leche: check 1111737 (75%) t=1628.8s busy=13/14
+con-leche: check 1130969 (76%) t=1658.8s busy=13/14
+con-leche: check 1151259 (77%) t=1688.8s busy=13/14
+con-leche: check 1162118 (78%) t=1718.8s busy=13/14
+con-leche: check 1173409 (79%) t=1748.8s busy=13/14
+con-leche: check 1192035 (80%) t=1778.8s busy=13/14
+con-leche: check 1205299 (81%) t=1808.8s busy=13/14
+con-leche: check 1216801 (82%) t=1838.8s busy=13/14
+con-leche: check 1228583 (83%) t=1868.8s busy=13/14
+con-leche: check 1240321 (83%) t=1898.8s busy=13/14
+con-leche: check 1248232 (84%) t=1928.8s busy=13/14
+con-leche: check 1256142 (85%) t=1958.8s busy=13/14
+con-leche: check 1269078 (85%) t=1988.8s busy=13/14
+con-leche: check 1284563 (86%) t=2018.8s busy=13/14
+con-leche: check 1296695 (87%) t=2048.8s busy=13/14
+con-leche: check 1308560 (88%) t=2078.8s busy=13/14
+con-leche: check 1327347 (89%) t=2108.8s busy=13/14, oldest theorem PositivityTheory.Rg.BcB.F.FX.Bo.rl_levels (#1319067) 12.779s
+con-leche: check 1342502 (90%) t=2138.8s busy=13/14
+con-leche: check 1351363 (91%) t=2168.8s busy=13/14
+con-leche: check 1358439 (91%) t=2198.8s busy=12/14
+con-leche: check 1371840 (92%) t=2228.8s busy=13/14
+con-leche: check 1381557 (93%) t=2258.8s busy=13/14
+con-leche: check 1394263 (94%) t=2288.8s busy=13/14
+con-leche: check 1415998 (95%) t=2318.8s busy=13/14
+con-leche: check 1430888 (96%) t=2348.8s busy=13/14
+con-leche: check 1443473 (97%) t=2378.8s busy=13/14
+con-leche: check 1458161 (98%) t=2408.8s busy=13/14
+con-leche: check 1476649 (99%) t=2438.8s busy=13/14
+con-leche: check done: 1477666 declarations t=2443.1s (check 2142.8s)
+con-leche: done: parse 300.3s, check 2142.8s, 14 workers t=2443.1s
+con-leche: stats: phases: parse 300.3s (index 23.7s), check 2142.8s
+con-leche: stats: check pool: 2134.477s wall, 14 workers, 1477666 records, busy 29844.008s (99.8%); tail 1.234s after the last start, 14 busy then, 1.278s worker-time in it (7.3%)
+con-leche: stats: slowest checks: 52.408s theorem PI.PC.loop_run._proof_1_1 (#583047); 50.411s theorem GlobalTheory.Poinc.TestAtPt.exists_uTest_isBC (#873430); 48.617s theorem GlobalTheory.HeightCounting.SideCopy.LamCopy.lam_copy (#840789); 39.481s theorem Formalism.IrreducibleCountingLemmas.GaloisIrreducibility.PrimeCountingLemmas.factorial_ladder_one_forty_one._proof_1_1 (#226691); 28.242s theorem GlobalTheory.HeightCounting.SideCopy.sigSpan_copy (#840895)
+con-leche: stats: peak RSS 26.09 GiB
+con-leche: checking: 51688 declarations on 14 workers t=2464.4s
+con-leche: check done: 51688 declarations t=2479.0s (check 24.4s)
+con-leche: done: parse 2454.6s, check 24.4s, 14 workers t=2479.0s
+con-leche: stats: phases: parse 2454.6s (index 3.6s), check 24.4s
+con-leche: stats: check pool: 14.671s wall, 14 workers, 51688 records, busy 203.192s (98.9%); tail 0.117s after the last start, 14 busy then, 0.318s worker-time in it (19.3%)
+con-leche: stats: slowest checks: 0.704s theorem HasFPowerSeriesWithinOnBall.hasSum_derivSeries_of_hasFDerivWithinAt (#40423); 0.558s theorem HasFPowerSeriesWithinOnBall.isBigO_image_sub_image_sub_deriv_principal (#40328); 0.374s theorem bernsteinPolynomial.variance (#50740); 0.366s theorem hasFDerivAt_of_tendstoUniformlyOnFilter (#35284); 0.364s theorem continuousMultilinearCurryRightEquiv._proof_2 (#38261)
+con-leche: stats: peak RSS 26.09 GiB
+con-leche: accepted 51688 declarations, 5 axioms justified by the solution Main (1477666 declarations accepted) (--verified)
+con-leche: theorem riemannHypothesis justified by the solution
+con-leche: theorem riemannZeta_eq_zero_re justified by the solution
+con-leche: theorem LFunction_ne_zero_of_half_lt_re justified by the solution
+con-leche: theorem LFunction_eq_zero_re justified by the solution
+con-leche: theorem LFunction_eq_zero_re_of_isPrimitive justified by the solution

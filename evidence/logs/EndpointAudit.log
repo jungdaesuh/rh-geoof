@@ -1,0 +1,97 @@
+ENV_ABSENCE_CHECK PASS
+ENV_PRESENCE_CHECK PASS
+AXIOM_CONTROLS PASS
+ENDPOINT_AXIOMS riemannHypothesis [propext, Classical.choice, Quot.sound]
+ENDPOINT_AXIOMS riemannZeta_eq_zero_re [propext, Classical.choice, Quot.sound]
+ENDPOINT_AXIOMS LFunction_ne_zero_of_half_lt_re [propext, Classical.choice, Quot.sound]
+ENDPOINT_AXIOMS LFunction_eq_zero_re [propext, Classical.choice, Quot.sound]
+ENDPOINT_AXIOMS LFunction_eq_zero_re_of_isPrimitive [propext, Classical.choice, Quot.sound]
+TERM_CONTROL EndpointAuditControls.goodNegative VISITED 2 HITS []
+TERM_CONTROL EndpointAuditControls.badBannedUse VISITED 3 HITS [EndpointAuditControls.fakeBanned]
+ENDPOINT_REACH riemannHypothesis VISITED 1487562 FORBIDDEN []
+RH_TO_GEOOF_PATH GlobalTheory.Mem.Top.Bl.geoOf LEN 9 [riemannHypothesis,
+ rhOfAll,
+ allChi,
+ UpperTheory.FinalTheorems.everyCharacter,
+ UpperTheory.FinalTheorems.everyCharacter_of_row,
+ UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin,
+ UpperTheory.Lit.every_character_of_theta_integrals_local_matching,
+ UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound,
+ GlobalTheory.Mem.Top.Bl.geoOf]
+RH_TO_GEOOF_PATH GlobalTheory.Mem.Top.Bl.canonicalKitClass LEN 9 [riemannHypothesis,
+ rhOfAll,
+ allChi,
+ UpperTheory.FinalTheorems.everyCharacter,
+ UpperTheory.FinalTheorems.everyCharacter_of_row,
+ UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin,
+ UpperTheory.Lit.every_character_of_theta_integrals_local_matching,
+ UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound,
+ GlobalTheory.Mem.Top.Bl.canonicalKitClass]
+RH_TO_GEOOF_PATH ProductionGeoOf.divEx_geoCl_geoOf LEN 17 [riemannHypothesis,
+ rhOfAll,
+ allChi,
+ UpperTheory.FinalTheorems.everyCharacter,
+ UpperTheory.FinalTheorems.everyCharacter_of_row,
+ UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin,
+ UpperTheory.Lit.every_character_of_theta_integrals_local_matching,
+ UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound,
+ GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt,
+ GlobalTheory.T.large_unramified_exponent_bundles_exist_alt,
+ GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt,
+ GlobalTheory.T.member_exists_baseLattice_alt,
+ GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt,
+ GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt,
+ GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt,
+ GlobalTheory.Mem.Top.Closing.divEx_geoCl,
+ ProductionGeoOf.divEx_geoCl_geoOf]
+RH_TO_GEOOF_PATH FormsPackage.formsAre LEN 22 [riemannHypothesis,
+ rhOfAll,
+ allChi,
+ UpperTheory.FinalTheorems.everyCharacter,
+ UpperTheory.FinalTheorems.everyCharacter_of_row,
+ UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin,
+ UpperTheory.Lit.every_character_of_theta_integrals_local_matching,
+ UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound,
+ GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt,
+ GlobalTheory.T.large_unramified_exponent_bundles_exist_alt,
+ GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt,
+ GlobalTheory.T.member_exists_baseLattice_alt,
+ GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt,
+ GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt,
+ GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt,
+ GlobalTheory.Mem.Top.Closing.divEx_geoCl,
+ ProductionGeoOf.divEx_geoCl_geoOf,
+ ProductionGeoOf.divEx_geoOf,
+ ProductionGeoOf.hasFamily_for_divisor_rows,
+ ProductionGeoOf.hasFamily_of_rxs,
+ FormsPackage.hasFamily,
+ FormsPackage.formsAre]
+RH_TO_GEOOF_PATH LatticeSaturation.saturated LEN 22 [riemannHypothesis,
+ rhOfAll,
+ allChi,
+ UpperTheory.FinalTheorems.everyCharacter,
+ UpperTheory.FinalTheorems.everyCharacter_of_row,
+ UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin,
+ UpperTheory.Lit.every_character_of_theta_integrals_local_matching,
+ UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound,
+ GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt,
+ GlobalTheory.T.large_unramified_exponent_bundles_exist_alt,
+ GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt,
+ GlobalTheory.T.member_exists_baseLattice_alt,
+ GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt,
+ GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt,
+ GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt,
+ GlobalTheory.Mem.Top.Closing.divEx_geoCl,
+ ProductionGeoOf.divEx_geoCl_geoOf,
+ ProductionGeoOf.divEx_geoOf,
+ ProductionGeoOf.hasFamily_for_divisor_rows,
+ ProductionGeoOf.hasFamily_of_rxs,
+ FormsPackage.hasFamily,
+ LatticeSaturation.saturated]
+ENDPOINT_REACH ALL_5_ENDPOINTS_UNION VISITED 1487586 FORBIDDEN []
+ENDPOINT_AUDIT PASS
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'riemannZeta_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re_of_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]

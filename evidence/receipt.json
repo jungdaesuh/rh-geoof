@@ -1,0 +1,1703 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "recorded-verification",
+  "scope": "Checksums and logged outcomes from a completed verification. Running the portable verifier validates these records and shipped bytes; it does not repeat compilation or independent kernel checking.",
+  "upstream": {
+    "repository": "https://github.com/leanprover-community/riemann-hypothesis",
+    "commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "lean_version": "4.33.1",
+    "challenge_export_sha256": "bd484ac9886a96f26b1d9a7a59ebd45b7a70d102c015d4f31f9302bbdd6ab2b9",
+    "con_leche_binary_sha256": "588c0b86a3cb5e9fbee489ec1d609435599d82b155df1bb4f5e6886d43e3a12e"
+  },
+  "original_receipt_sha256": "cca288424c43874e05b2b371785213324799f8990ebb452fe81ffab81d38eb75",
+  "original_top_sources_sha256": {
+    "Main": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939",
+    "Statements": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+  },
+  "endpoints": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "build_counts": {
+    "proof": 61,
+    "patched_release": 24,
+    "unmodified_release": 9,
+    "total": 94
+  },
+  "builds": [
+    {
+      "module": "FormsBridge",
+      "kind": "proof",
+      "source_path": "proofs/FormsBridge.lean",
+      "source_sha256": "5024f1e5478df3909ec954eb0272827d076f1ae71f35aad4606d61fd5084c0e4",
+      "recorded_olean_sha256": "dffe55e6636c19245a188220d4afe47f73ad0665e4b6e26ecbb9ac854be8f4bb",
+      "recorded_build_log_sha256": "e5426abbdbce9b32edc1521922bdfda5651e4f62f4b1ef8ec50e913e583f2130",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FlagRegularity",
+      "kind": "proof",
+      "source_path": "proofs/FlagRegularity.lean",
+      "source_sha256": "0495053966395b2642a983b1b41e4de90f3bf55b98b0c178070711fd3ea50deb",
+      "recorded_olean_sha256": "5fa36f02ad855543b4d2e2b2ef0c6d0f8b34f14a6332800258f03386e7c7f453",
+      "recorded_build_log_sha256": "2ecc883779b87d67b58a8f64cbe26e2c5d7019e681cd84bfb460d6d3d66bd48d",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "Boundary",
+      "kind": "proof",
+      "source_path": "proofs/Boundary.lean",
+      "source_sha256": "d80f809b94c840a251821cb2fedb53af4af7985b4db384b722af1ca4cb1772ce",
+      "recorded_olean_sha256": "1439fa3acf07aec0d14b948c85aa409e9dfbbb8e18601c8de69b9a46f5c41d32",
+      "recorded_build_log_sha256": "610d4dfacaa7ee083582659d6a7a7cbeb42c05b9b5e620b0c39173907f8e755b",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SelectedRegularity",
+      "kind": "proof",
+      "source_path": "proofs/SelectedRegularity.lean",
+      "source_sha256": "83b5e08384aef764c0cbd811832b086346f9643b0b58702931674b4321804837",
+      "recorded_olean_sha256": "ed58a1f6e6dcc26eb4c5e8f2be6b6a6e26b02c0be67ca25b9a6a0c39ede3ad19",
+      "recorded_build_log_sha256": "cb32d758f70ee1ac2e49f56403e74bb1c199551007d8ef025d12c0325058c5fe",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "BoundInputs",
+      "kind": "proof",
+      "source_path": "proofs/BoundInputs.lean",
+      "source_sha256": "eca6a99a9d44bbae6b02adb0ba79312d456cc2e76774f411185a0a84d00f50c4",
+      "recorded_olean_sha256": "3ad535a9e2cedcae02722975e7b100af4796283751d32873fe4028e48adfc22d",
+      "recorded_build_log_sha256": "a0640a0005555bd81715d11db7c798b3169a7c8b420fdcd65e3e46eacaa3662a",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "GoodKey",
+      "kind": "proof",
+      "source_path": "proofs/GoodKey.lean",
+      "source_sha256": "dcd7e846c348d33fdbf025e0108f74b55bd01913ca32a3dd8a0a9b0b40cae4a6",
+      "recorded_olean_sha256": "6cdd4997d0a12451640394bd3bc91fc895ae838a1bcc752fa6d3cdc11c9c222b",
+      "recorded_build_log_sha256": "a5a0b19b3319ceb78b44d23fa5faba50aa2c5fda6cb4d0d5136a3f7073bf30f5",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "Character",
+      "kind": "proof",
+      "source_path": "proofs/Character.lean",
+      "source_sha256": "65bac765a33549cda83e7459fab5d2809573b9c03a8021dc44499c3bdc28b716",
+      "recorded_olean_sha256": "28ec37c7e63f74ac33be38205b085b998c10a3da003c053a51aaaad42b5d15da",
+      "recorded_build_log_sha256": "f7f476bfb6db969009f28d85808343901117bf1adb0c51b3ab1036d5ab8bc139",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SelectedBoundary",
+      "kind": "proof",
+      "source_path": "proofs/SelectedBoundary.lean",
+      "source_sha256": "04a1aa537df3cd4d5a1080967736e17c5d47969d20dd7581a8534b851761762c",
+      "recorded_olean_sha256": "de11ee0a5d9a0fdc0c0d2d66024344e093cf6e82aff7e2d822cc4b2060444ec8",
+      "recorded_build_log_sha256": "186e3e4af1dd5c9f92fe713011d2d34cfbcb6c2bf6194f414ba2d06da7e12f53",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CoreInputs",
+      "kind": "proof",
+      "source_path": "proofs/CoreInputs.lean",
+      "source_sha256": "cb09cb761a08e9d0aecd107184ecdb80a84183484cbe680560bedf365216b7a5",
+      "recorded_olean_sha256": "3da22091df65cb83ebca3186f1580246008358e6d3ec524f6034cbd588b51d90",
+      "recorded_build_log_sha256": "b8e3db1533dfb8690f369ef1cadf6193756cb6b67b3e8afb0eef177f21a3af19",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CanonicalWeber",
+      "kind": "proof",
+      "source_path": "proofs/CanonicalWeber.lean",
+      "source_sha256": "bd70694c4a2dbd6cdd85c8d44cb4362c8def3cbaca40b86d94297fe608e912ed",
+      "recorded_olean_sha256": "6c8ab9b0c459735d41747ebc2d0b6d56a518c72887edd69285c16781320d4124",
+      "recorded_build_log_sha256": "1a9073173a91a3fa26fa344abb1fb2643a799b64ad75af105a3d181e8f801feb",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowModel",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowModel.lean",
+      "source_sha256": "c23a4586e43ca90936db455036ed872f5f8d701f505fe579faedb0327beb4f53",
+      "recorded_olean_sha256": "9fa375f1c312418ab6d160e0af5e04fe3f128029a53b1ca444ea162a657026f7",
+      "recorded_build_log_sha256": "a8809ed209b111c606a01972e356d5eae906c5961ed95edfb1263ab05a1c268d",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowToroidal",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowToroidal.lean",
+      "source_sha256": "46059963918ea2320bdc66a53e27c15b56da0509ee482a6a595c997056e6a26c",
+      "recorded_olean_sha256": "7200f030df08713fe91df5ff6a05668811f094ae34ae165a30e5773d7a37dd33",
+      "recorded_build_log_sha256": "399536b5054f3268dff8d4148f53357b8f02c85ee513bd2d83e1ac5917143872",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowTower",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowTower.lean",
+      "source_sha256": "8a47325acbff7bb8f2608c06d3d08b83fffba37c1a1a26533f1e61edf3ffd6b4",
+      "recorded_olean_sha256": "757e7773e6b2ff2efc2f9787d65d6a835df655288372737966d5ab8f89e1a6f8",
+      "recorded_build_log_sha256": "53a13bc0c23c9251d2fecabe798d33475fcd4bd25f3774a4b4d370d29a4f538a",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowMatchedFamily",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowMatchedFamily.lean",
+      "source_sha256": "658e92bdb58fc561bf6d8aa3c6503ab5e911493ab9910004d55a43b3f76e7ec6",
+      "recorded_olean_sha256": "5c362f126eb12bd2e96b11e4adf72462c77cb38bd906a6808c71e229067a625c",
+      "recorded_build_log_sha256": "4075a250f31723d6868748d9b14a16f55d29c99ad6f01ef38eaf1ffa6edd54b6",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowObstruction",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowObstruction.lean",
+      "source_sha256": "c981c16b795b74fd22deb6726b9c4b24f6f45dc3cf589e71b56ecfc1e2f55a8e",
+      "recorded_olean_sha256": "5a2188b24d7c2e266406b0f28924336372fe7f1c217c231535bc08f12846dc3b",
+      "recorded_build_log_sha256": "643e185fdea12849f1d1449ec05005e0e74e10cc81adfa29caf72e8d4252921a",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowCriterion",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowCriterion.lean",
+      "source_sha256": "c9114d067ffc42c23206c19d199c79abffbf33e2f275912ed3646912ae29b0be",
+      "recorded_olean_sha256": "43422d7294c805f213a60593a62490b1c6dc15365ddc757058f5e5f838bd5be3",
+      "recorded_build_log_sha256": "2850d11116b755f818c17fd5271fb2912f16815fd2aa5e36938e21257ebc551d",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CurveWeber",
+      "kind": "proof",
+      "source_path": "proofs/CurveWeber.lean",
+      "source_sha256": "f01f592dbc48e2db5564e4aeafc91007f429d98b8c181790108acaaf6a2f882b",
+      "recorded_olean_sha256": "07be341bfb68a8de74cba594f2840ec82c9972f49c79f31335b77b50167a2d99",
+      "recorded_build_log_sha256": "ff7768ee8291b5f7a2eda7c5efa5a007abe922512060ea8bf7ebc2be899b3762",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SelectedFields",
+      "kind": "proof",
+      "source_path": "proofs/SelectedFields.lean",
+      "source_sha256": "d3130d62fb87d87fb1f21757260457a7257da4c2a03b287a1af955292d2413da",
+      "recorded_olean_sha256": "470d11f54016f5a8e31a72029fd359ef51ba45d2e2334fbd3e68418751bc228d",
+      "recorded_build_log_sha256": "001ef2f4b72f3bb8927c234a4320b0e9e4e9b619025f1e5e305180d38bcfd6ad",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CompatibleBase",
+      "kind": "proof",
+      "source_path": "proofs/CompatibleBase.lean",
+      "source_sha256": "d1dd73f303acdf73d9d4c63aad4eee102e22d75bd9a6639a6951f09166411681",
+      "recorded_olean_sha256": "b6abe443f35712b8f0b2d5a049683b34f5f023103fb2b53ade329da150532a8e",
+      "recorded_build_log_sha256": "51bd2676def93116970ada67a87de7d9301d1224ec2716a9d32abbebc4102284",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "RayCriterion",
+      "kind": "proof",
+      "source_path": "proofs/RayCriterion.lean",
+      "source_sha256": "5f9b77cee641ae9e6bb6620655df28606ce31a27b46af168e26fadd03df034ce",
+      "recorded_olean_sha256": "60f9fa71fac6534a82367e903ab9243758cb2e30a45f2c6b6f24f0aa99794164",
+      "recorded_build_log_sha256": "b7b2c8cec5d2dfc4889287a0722f6ca5d5fc4a796e3252606d7cf472130eb781",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "StageFamily",
+      "kind": "proof",
+      "source_path": "proofs/StageFamily.lean",
+      "source_sha256": "4c314e8ffc5c45d3cecf52b6d0aaea5a4c5ffa72768802a650d7c472b5cbdcff",
+      "recorded_olean_sha256": "96c50dd2dfe03dfedb7f4b96d54a314e60b6d01d6a5d3b619cbb0b9bc419f83f",
+      "recorded_build_log_sha256": "6608451967d6e240501c521e4c1d5672695f9932db4d412ca050a8e957f9dc0a",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ExactSelection",
+      "kind": "proof",
+      "source_path": "proofs/ExactSelection.lean",
+      "source_sha256": "d35bd0b7ba4d4e8559d67c7a772280c73f5a4acc68dd84d34463cf11458eb6bb",
+      "recorded_olean_sha256": "3a206d684e977d16107ccc80e397a0525509e0ccf6d15823bdf904dbe54e0ca0",
+      "recorded_build_log_sha256": "838647490343b98a4c0b4e521a25d3f9a1d42c14259f2b6a0e8119cb6d24d945",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "LocalKits",
+      "kind": "proof",
+      "source_path": "proofs/LocalKits.lean",
+      "source_sha256": "45808e92fbad63aea63abddde18ef5bb7fe8168c8861f9aea31e62d8088b532c",
+      "recorded_olean_sha256": "f435fc5613d92e6f290f31f6ab1ed9be6f5685e3a3b7dcea35d0475ce30e6507",
+      "recorded_build_log_sha256": "7faee8f9c26ab5faefa1da1c1a37cde7101261e2cac7961a6e79b5d41469cb30",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CoreBoundary",
+      "kind": "proof",
+      "source_path": "proofs/CoreBoundary.lean",
+      "source_sha256": "5e6c256b1635a361cfd707d7703a388737cae790f7450b632a4ab6802fb91e4e",
+      "recorded_olean_sha256": "50d391f94f2014cc3e88f80bced3b585396608e36bd7cc0b50a3f924acefb0b2",
+      "recorded_build_log_sha256": "d37d2f7e582588a298ea2c63c1859a29467b3d438f9e5b6e2afd07f6dc66d6cb",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "EveryKey",
+      "kind": "proof",
+      "source_path": "proofs/EveryKey.lean",
+      "source_sha256": "5a964d72ba6e6e95fdf7bae19d8fcaf600b77ee47084b44bc4144f160eccbdc7",
+      "recorded_olean_sha256": "b991708352aac1f3dd196319c60e63c1bfc9e344363538da678a9ac5c5be9fc2",
+      "recorded_build_log_sha256": "bbb3f7113e68fc29fc87284a85eceb8dfea3c15208c5491d1d6d8ff38cdb7291",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FullSections",
+      "kind": "proof",
+      "source_path": "proofs/FullSections.lean",
+      "source_sha256": "f1c4fac6fb74a2962b5d7ce200b902404e105e0cf79e8fa603da9e608224316d",
+      "recorded_olean_sha256": "85f95862131bd6f9347b955fc27d5f1e56cdff8415cc27877b535f4f72bdfdca",
+      "recorded_build_log_sha256": "d839e57098fc7f7b5538dad5a4bbdef7849b0b814a4bf294a122ab2f751fd4ec",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SpanBridge",
+      "kind": "proof",
+      "source_path": "proofs/SpanBridge.lean",
+      "source_sha256": "03f9551e908fdf970cd9955645d83ba1906ede1a5598c128a94d01b3847d6487",
+      "recorded_olean_sha256": "567ca9aa8ab96bd9c86e2eaef63126d3af5fcb9810e8cec02b5a41919c9c85a7",
+      "recorded_build_log_sha256": "d3d6652d24b58b982da6428cb8350fd06dae656b6526055b094164bd3360cece",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SectionInverse",
+      "kind": "proof",
+      "source_path": "proofs/SectionInverse.lean",
+      "source_sha256": "462caf356e8a78d7462c0f148f53abfd62f6f42c6bcb419f27e2056fe62560ee",
+      "recorded_olean_sha256": "6e4e019dfb85a0cdb3d81c2d5cfdf966b5c021b859b6cd692619027cd4e53b4d",
+      "recorded_build_log_sha256": "7b45c1faffdf9bdfe280e3d7e036bf28c69c4f88458f2b46fdcbd3acbec53789",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "WeightBridge",
+      "kind": "proof",
+      "source_path": "proofs/WeightBridge.lean",
+      "source_sha256": "b883fccaa98bf30cf75f56e6315803a7936b4f87eb10377ffb4cabb6420d0bb8",
+      "recorded_olean_sha256": "6664d1cde17d8474ce5bcc0637e591b56571c6dc353c777bbf221fd5eaaf84e0",
+      "recorded_build_log_sha256": "a82fc0236a507d5aa45ed389c2b6a6a0d3eb88af26a3cc4cc895e8c5315bb648",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CuspDescent",
+      "kind": "proof",
+      "source_path": "proofs/CuspDescent.lean",
+      "source_sha256": "e7c0725222b6b6de683bd18b0c97fdaaf1c134fb89650d6c8ab84c0bda5e6dd1",
+      "recorded_olean_sha256": "53b2dc23bf106956bfd3aac380a2a2b6b589b19df15d725af1fc586f9ac3c1a8",
+      "recorded_build_log_sha256": "86733fa1211f2c94a572e6f06dbd69c2fff578fe067b04d7d1ba4af421ee3129",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SingleSpan",
+      "kind": "proof",
+      "source_path": "proofs/SingleSpan.lean",
+      "source_sha256": "19bb26247e86c80da6b95ce39e3874841ce98d2bf7d9042ca29464bf656577eb",
+      "recorded_olean_sha256": "ff2109f1c0ecac039400f6786b7c5eb4ea7fcfd9ea7fe391bd325344d2bbb8b0",
+      "recorded_build_log_sha256": "06378b3675e4680d6aa977550d568ef5df25a64ece1628d0fcca9ca27f918717",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "DivisorSource",
+      "kind": "proof",
+      "source_path": "proofs/DivisorSource.lean",
+      "source_sha256": "6dc4f96c7414a1fa80d90072bca7266be4be61d2ff4c3ad986891505355dc066",
+      "recorded_olean_sha256": "fc4e84ea930f7afd046d2a06ffe2b6b72f44583e724d99d666b296997f843dfd",
+      "recorded_build_log_sha256": "da3360b7f4f67f4c042d3b8b004e0d95ee5fabd408130cf817929a0583a1c1e5",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ProductionSpan",
+      "kind": "proof",
+      "source_path": "proofs/ProductionSpan.lean",
+      "source_sha256": "eabca0dea4bc98053ffc187b4733c1e4583c97d605fd54851a7f04219a239d96",
+      "recorded_olean_sha256": "37980d68bf647eae02428d99aa3d53c41932af77c5818e223da000b9004bba6c",
+      "recorded_build_log_sha256": "34cc2d46608851cb7bd9d27cd01eacba78d97bd7be30e05dd2e3f83fc3f4e30a",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FormsAlgebra",
+      "kind": "proof",
+      "source_path": "proofs/FormsAlgebra.lean",
+      "source_sha256": "a2890b16172a35907bb3658d4804053f7232a50d404ce79032e445f4d5a2070c",
+      "recorded_olean_sha256": "7d15aadbc75bce7178551579b12332cd257101efaeb3d0c55a3f1aaa5d83f8ef",
+      "recorded_build_log_sha256": "498f253dc0c91897e24572ff9e8c17089878d785a9942f5da28df3262da00bad",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ValuationLift",
+      "kind": "proof",
+      "source_path": "proofs/ValuationLift.lean",
+      "source_sha256": "15222f0878aae522a46fa5c8efe659cceca9d978f20d70253978586de4beb27f",
+      "recorded_olean_sha256": "93130b0b5c205d47f9db140d99e9926ef86e4a5d6860b617b6beb015b947e8a1",
+      "recorded_build_log_sha256": "4e56d46640dd74d79a677f0837cbd3dbcf0804cef9f8b2367828d601f050628b",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SingleEmbeddingVal",
+      "kind": "proof",
+      "source_path": "proofs/SingleEmbeddingVal.lean",
+      "source_sha256": "a65e817fac597f8d54d2924571e699e30a991ced0cbd47633adcfb9d121091d8",
+      "recorded_olean_sha256": "a8be6962cc4e661d0e18f0950faad231c67746aac3cfd9d88869e771b10b51a5",
+      "recorded_build_log_sha256": "7a2679fc8e6f5784db8c375c1f66c677f96e18005986870f5d1a6dd000d4aaf8",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CrossModelLattice",
+      "kind": "proof",
+      "source_path": "proofs/CrossModelLattice.lean",
+      "source_sha256": "6fb09b604386a9702ad21d775f8909c870220688c2eae6e6ba9451066fd52733",
+      "recorded_olean_sha256": "30c30803bafd6a8706c5d76e9a8ee6c205cd07a14ee55c932a56390fa86aeef6",
+      "recorded_build_log_sha256": "f1b9d8be1befec5622b7dcd4ad853871cf86b812c5a05e8b2e35ad79c22a7d90",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "RowTransport",
+      "kind": "proof",
+      "source_path": "proofs/RowTransport.lean",
+      "source_sha256": "260cb950c34f13d52b2d9c1bd74c1eac623f6f430d97db812ed68349d05e9d5c",
+      "recorded_olean_sha256": "fc05a6de930a916c48c62cf94b183a4ee35db3ccbc904b477dc2e3c37e0243d2",
+      "recorded_build_log_sha256": "4659cd7be7eaceb505c4760d08dafc042ed3480e0fa3c0e715089a0869990344",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FrameLift",
+      "kind": "proof",
+      "source_path": "proofs/FrameLift.lean",
+      "source_sha256": "3bc2974e64761c5a232c997b91b1703dd50a162de3d4ac977af258d4f5cfca98",
+      "recorded_olean_sha256": "cdd9d70ff9f87843bca902f9a60058d2046445507f9ffac2b578a108ae447839",
+      "recorded_build_log_sha256": "9309fb3d16e149b4017c12d4effb49a5e347e8449969d404fddfd4e9984e2c3c",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ChartLift",
+      "kind": "proof",
+      "source_path": "proofs/ChartLift.lean",
+      "source_sha256": "c75425b10c09b49b4e30a7e316d84f30fa5cdb0e4e1fff928683211bdc99cf7f",
+      "recorded_olean_sha256": "bf80d19a1cf0c1cd449bd7d9f4a42d53dd801cbec832a76c7ff46761d7805cf2",
+      "recorded_build_log_sha256": "be69b376d7d45ba1079afa24f76a3d1e3da77282b997c4e269ef4c778c63008d",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "Provenance",
+      "kind": "proof",
+      "source_path": "proofs/Provenance.lean",
+      "source_sha256": "b6a21a451216ae056887c31259d7e6a6986166ab78df3de75f5001cf8ac99f72",
+      "recorded_olean_sha256": "f3f8b8063939deb3155443c99dcc238b3ef27299e21cb6200718f49bc9d6e39a",
+      "recorded_build_log_sha256": "01d74ec6b7169d619193e3b41db174b2aacacdc29bdc1c42218c4c8d1ebf32c2",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "LatticeSaturation",
+      "kind": "proof",
+      "source_path": "proofs/LatticeSaturation.lean",
+      "source_sha256": "05a0928fa1e8622cffe36dd43e919aae1e30a23ef495bb8cd6721e5ee7ad4af4",
+      "recorded_olean_sha256": "5fb747d15ce76067a2d64095c690fb2dfc9c08ed49d82a6ece45409e0b8a277e",
+      "recorded_build_log_sha256": "09d3804e158e4b5d08c096caf672b2ec6a2a30677af74b011175d95f32ef42b4",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FormsPoints",
+      "kind": "proof",
+      "source_path": "proofs/FormsPoints.lean",
+      "source_sha256": "8160989ab32987ec656457ba47b620b98636409350c77f2c7f0c4fc0866b0488",
+      "recorded_olean_sha256": "44230ec29d1f790c97331b5bdf969974d253bea12ca29dc8baff2b345a031604",
+      "recorded_build_log_sha256": "4258dcaf65703b7f57500b3922a30c94db4f264c61c658d5cb318cbb59d5e82e",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowMap",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowMap.lean",
+      "source_sha256": "b68ef08090769692368893c3b06e586989ae6d6b5e1cb480a40878e1bcc0f936",
+      "recorded_olean_sha256": "289007345f34e520bd992c7e42413afd823ea12470a6f9d06d29c8c720671251",
+      "recorded_build_log_sha256": "f8e46ca7579bb1f1401479382e021e2f29eec33ca46a47be15472c30650c740d",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowSaturation",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowSaturation.lean",
+      "source_sha256": "1ade1d897d21a757c5e82073fab97b3b61c9749518f5d4d3d934495b84c8f0b8",
+      "recorded_olean_sha256": "d21ad9cb79003d35ec3875f8caac8ecd85af156ddc0e7acc3735042eb51401ec",
+      "recorded_build_log_sha256": "abb06fe44244667bc3cd7bcc9933e8b48061420b42daecd2bbe71167d64c1b1b",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowTransfer",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowTransfer.lean",
+      "source_sha256": "70bbc5b65efda1a9a20cdfc9c3eb2b67c68a33454573e97a17602dc204b6cd4f",
+      "recorded_olean_sha256": "d3bdf26d8b59a777660ac1414fb9738558b1a50e654008aa4ceb434df38eb452",
+      "recorded_build_log_sha256": "351d630fbbd238d81070acf014296fadb76f0679a7924a97244d984b95ad9880",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowGeometricSaturation",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowGeometricSaturation.lean",
+      "source_sha256": "bebd9fc69510e804bc5544ddaace5a3ecf4a94679564f677a22a1566bb97538f",
+      "recorded_olean_sha256": "7955df219ccc69a1891ae9c1b7a5fd35483ae014a8ed0a00670d075117dad611",
+      "recorded_build_log_sha256": "d25b1aec05e4c7703fd35b57baa0af150fa3958c61f51e9ce56b3c0664b57225",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FirstRowComparison",
+      "kind": "proof",
+      "source_path": "proofs/FirstRowComparison.lean",
+      "source_sha256": "21e2164cb0ee35e78c56a576d5789ba639d2d4a4f8aeb5c543a09558b4433d8f",
+      "recorded_olean_sha256": "b191c108d44ebc3deb0f17aa4a0f42c185d5529eec8e91e2979c0cfc3dd3055e",
+      "recorded_build_log_sha256": "2b972b2fb6715ad4a834e1962a85497f7aa35277f802289c08f01a33b31bbcc3",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ScalarSections",
+      "kind": "proof",
+      "source_path": "proofs/ScalarSections.lean",
+      "source_sha256": "dbb227d17d70710384ead784d1655da96d5b455c0fdd144f3b5fa7a7c76537a9",
+      "recorded_olean_sha256": "84db493b142f78f92af9264092af64e39ad08c3610abec4d44e1b3ecce2c2243",
+      "recorded_build_log_sha256": "b8616bfc415a319eb7e0163bff736eb9e862ae0554e6f1fc80f0996deb79fe33",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "SectionMaps",
+      "kind": "proof",
+      "source_path": "proofs/SectionMaps.lean",
+      "source_sha256": "6f5fd23cea7e0f64c5855b6cf531c9fa03c4e5537e156bf2403d36a394b1929d",
+      "recorded_olean_sha256": "8a103953536845f853ad17f263d58aa3df597340b7c7530747c1f0ca0aca7d17",
+      "recorded_build_log_sha256": "672fd3f58cde12300c4e9dff8333c492c7020ab8f9224f99464ac0c761a6e3d8",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "RowSections",
+      "kind": "proof",
+      "source_path": "proofs/RowSections.lean",
+      "source_sha256": "26bc837381d5aba9dc984ccb69a485458e494466c30fed97d973a4f1126f1e85",
+      "recorded_olean_sha256": "1dbe67336d95f69b4617afd316ca0ff21d84dcfb36946a102db1309864d6ff42",
+      "recorded_build_log_sha256": "6984e67da8ce823be8a6b5d1a34b103fb65a58868b15c61249b17c791ed28d72",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FamilyInvariance",
+      "kind": "proof",
+      "source_path": "proofs/FamilyInvariance.lean",
+      "source_sha256": "bb1dc27e94576b8bef2627377a6587ffb15b55cdfdf26eef2a827035a8e34e0d",
+      "recorded_olean_sha256": "720472c8bfda56880ceddd34bcfcc2547a7dc12e38f477e276f6f395576c99fb",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CanonicalVdd",
+      "kind": "proof",
+      "source_path": "proofs/CanonicalVdd.lean",
+      "source_sha256": "d59cb7887cfb5613138b413e584cc997964166508243cdeb029e4f949e8cc049",
+      "recorded_olean_sha256": "b2d7bc955a253cde266f03e40e3bcc5d79ab0fd486e8b2c9162a7b708b377ba6",
+      "recorded_build_log_sha256": "50be1546366e827196b2ac105b14a9be5bf7a4740b264a7771d48bbce472005c",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FullGeometry",
+      "kind": "proof",
+      "source_path": "proofs/FullGeometry.lean",
+      "source_sha256": "468de69eacb7a632993d25aa784e54ec1bbee57ed9359d6228e0fd7ede2885fb",
+      "recorded_olean_sha256": "922a43e28ffbf005c7ba4786b31ad98ae318e7bc8108d98a242fb292a5ca2b8a",
+      "recorded_build_log_sha256": "be642a14f8f1c45d707aadf16e738af1ab51905a2805b747d3828b10a985ddf4",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "CoreObstruction",
+      "kind": "proof",
+      "source_path": "proofs/CoreObstruction.lean",
+      "source_sha256": "9f986e5bdab40a2a1832e6105c54e770a3e332506539a1191a0f8c804eefbfef",
+      "recorded_olean_sha256": "808d75621ba97b830966941fa8691fd5ad3ba133dba7d55d582d49138487d824",
+      "recorded_build_log_sha256": "0711127d31b0d26a4e14ea721d8f3b1deb4b50848fd5878c08f6694dad812aa4",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ExactRealization",
+      "kind": "proof",
+      "source_path": "proofs/ExactRealization.lean",
+      "source_sha256": "767a3984368f1b43ea4922428ed8f8f35b97fdf1d941acbe308bddcbb007af0f",
+      "recorded_olean_sha256": "fbebd6fee320bb28fdb40c16c364efcfadca88bc9a9c430b52786499e1bf8b11",
+      "recorded_build_log_sha256": "7d9ea07f496fc69d0c614f31d64e716c39140605b3ac4ae27bd24030ea2569f7",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "Realization",
+      "kind": "proof",
+      "source_path": "proofs/Realization.lean",
+      "source_sha256": "2f3f9b2b9b2aaa189c20620a32649c0570e5f7d16c5330e179ad0f2f3e5b9480",
+      "recorded_olean_sha256": "5dc08bc160b7a23627d55979505360a6d87d067966a2e1c86e476cdc9ed9b059",
+      "recorded_build_log_sha256": "b05f164f380c733c3a78d89bb4b6cb20a153f9939c3b9a931e1409547a683bfb",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "FormsPackage",
+      "kind": "proof",
+      "source_path": "proofs/FormsPackage.lean",
+      "source_sha256": "a8a462e4a92366932a74d12b94b16e824d4f1dcbf62147d4a3de2fed90e046b1",
+      "recorded_olean_sha256": "9095f67644f61261c673e319d94bfad309aa20d0db16a7bc13eb16d3b4674532",
+      "recorded_build_log_sha256": "9ede5c9cac59ced457c6364f8de9e713627531c9ffd70cfa355c0c70e847ef6d",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ProducerReduction",
+      "kind": "proof",
+      "source_path": "proofs/ProducerReduction.lean",
+      "source_sha256": "dd7d7a5a02d46218137b9e5dc281fcc2069653d4adfdf86a62c2ff95959ba758",
+      "recorded_olean_sha256": "e0c4ce7764e736661d72e36600e222f84a7fa4bac65aace89b1ef76310ae73d8",
+      "recorded_build_log_sha256": "996ee2e83cdb4a8de30e113302ec3bcf4af652c876583ec54e12e53a6def7a54",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ProductionFamilies",
+      "kind": "proof",
+      "source_path": "proofs/ProductionFamilies.lean",
+      "source_sha256": "fd776bfa0d0df10375041f4551eab74b0b4b1ecc7d74039bdefadb7c2af43942",
+      "recorded_olean_sha256": "39d981d646bd8fcf63b17df10f24d1895fdca38433909f28ae28e3a6d87d2552",
+      "recorded_build_log_sha256": "76661c43455e0f4123f32ebe3fdc9903582c5fc3ea30f5aa8616f418ab6a8722",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "ProductionGeoOf",
+      "kind": "proof",
+      "source_path": "proofs/ProductionGeoOf.lean",
+      "source_sha256": "3ce11a5134b1f22d21f0f61f5593fe90985aa743a9834955db475080b850cfc6",
+      "recorded_olean_sha256": "37bf48a17f8751abb088ae0b2eecdb6d24d4769334e54c7774bcf34ae2cbc9cb",
+      "recorded_build_log_sha256": "afcb4907ff84275c38bc880e9765f2c0c7e687f81b5eab5369f4de71b26e6f0f",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": true
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+      "source_sha256": "6ef9984924cbb59521dca9a1f07fd1f74ff0c10689558a187b6d6888ab21b163",
+      "recorded_olean_sha256": "66ebb05d77ba3f60969ae3696ff890173c4fd7f2750b971e63ba23a07e8beb0e",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NotLamAreShift",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotLamAreShift.lean",
+      "source_sha256": "27883d625719fde0cf3d4dc71cf75ba27746390cea4478747b6e701af67bbd29",
+      "recorded_olean_sha256": "c57b320ee3451522fdb592333ebb9562203906883efab4f08192a9e1a1e8e3f4",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "source_sha256": "acbcd3368d08b9d95fea3a2a3551a2488afd772d9a7d47f1afa0e89927e8dabe",
+      "recorded_olean_sha256": "91fe777493c6d1aa274d2f55a8f4754d02a3f77d32dbe8bbf16dfba19cb39771",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ParMem",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ParMem.lean",
+      "source_sha256": "327aaa3e48cc3360a3ef6f535ac4a063c3be2abab676514209cbf48a807d3ddb",
+      "recorded_olean_sha256": "5cbecd6658b5f4760bd16bf7a88f3e54d138607ac375ac3217fc974f62e816a2",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.MultW",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/MultW.lean",
+      "source_sha256": "5739de0c14e2aefb93ba12e5db629f456e1bc93e6dce3f39716ef90caf9d805e",
+      "recorded_olean_sha256": "60a786f90b47b8247531b06732ca5d102238961b7dff3f9cae5651da69b6c77c",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GKeyFin",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/GKeyFin.lean",
+      "source_sha256": "59850ead9390908146028e2ae438e161beafd8c1ff5a3004459c8ac501e0bc9c",
+      "recorded_olean_sha256": "b71bfe1622dcd16f3d629ed30c82edb1993ad4d03fc5ea4c05c3d2df52665c15",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.Prm1",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Prm1.lean",
+      "source_sha256": "c813bf7864e2b061676eff854016137f4eba8f9b9155559012ea82b8cab22deb",
+      "recorded_olean_sha256": "89b58e004a4c9ba9dd04a22cc3ca889d745cf570b9e9877b946421437a0bc0fe",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusion.lean",
+      "source_sha256": "f627fed9204715d7d8d418bbe7d252c820dd9e9462ff9f66cdb9b35f419cff28",
+      "recorded_olean_sha256": "4e2f76c6de418a4beb44b55dcc8c266bc2c8d8f574a8beb7c71aef60e351bcbf",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusionStatement",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusionStatement.lean",
+      "source_sha256": "d52be2d39bddbb87d73e31c4ce1a58bf86daa07ad3786ac870afa22909489ab9",
+      "recorded_olean_sha256": "03f04bd73d227ba7d3442aacff3147633462434739fc72f36e74f1e3080b7afb",
+      "recorded_build_log_sha256": "37c41e23dc5f5179fbb0ea6fa8de5328bd5a22c1a123e4dc79573a9025938ac2",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberEClosing.lean",
+      "source_sha256": "4ecaa263cdb704afd043028f13c3ebc6cf4ebe0c9d855508ccf5ada7d40c6bf1",
+      "recorded_olean_sha256": "eb87625d399fc252bfed1c1ca30ebe18c8372647376151c70e51888a7b938ca0",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LinkOfClosedAtFamily",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LinkOfClosedAtFamily.lean",
+      "source_sha256": "fd3da5ea5a3ea9d350859a2c1c2d80b7f61e76b67ec98892c3ce1437583aa2bb",
+      "recorded_olean_sha256": "29fa8ac219f614c427aa5070c250cc4cf4f69259998b706faa368910562bab13",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkNFam",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LinkNFam.lean",
+      "source_sha256": "1ea9b4c0bcf2f9bc332e7d76fa59a77421e4911a8cdd3f7d729bdf5c9bee4a80",
+      "recorded_olean_sha256": "350e54c2af45538d9cac0e747111b50781ac5f25b28f0e3a6f1cac718aca774c",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OpenFirstParametersOfPublishedUE",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OpenFirstParametersOfPublishedUE.lean",
+      "source_sha256": "c6a11de08804ec112ae2f16ed56e5d6d036357ec2c20ffc0c92103a3f697bd4d",
+      "recorded_olean_sha256": "d3cbdd3b2f98675797a213dc419959774f930888ce92118c987b23c0fb371783",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OpenOrbitOfUnramifiedExponents",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/OpenOrbitOfUnramifiedExponents.lean",
+      "source_sha256": "78244ff6e062aa37d3dc20227d756754cc0a4db54c8806d47b5d438e46e295c6",
+      "recorded_olean_sha256": "0da53c165d681cf751c7b67bb8c0359c6b98c47ad9e148ca58b71896c822d965",
+      "recorded_build_log_sha256": "5e1dc2db8a145129c043847f3d7b87f9f0e975b2860c54a3e8a159d5784320c5",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemberBuiltLinkedGeometric",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometric.lean",
+      "source_sha256": "12cc12b9a2fe6dfe80fc14c1a991bb9b6dd4ded3d4a8875af6d7065a22779d72",
+      "recorded_olean_sha256": "edbaf119a559f569bbc22c8d563106deb13b66dd0347c176fa3059cfdea428c8",
+      "recorded_build_log_sha256": "da275edf565fc60f4f127a223ff7d04cb39108c94e92956b958c7c8a34939615",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemberBuiltLinkedGeometricStatement",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometricStatement.lean",
+      "source_sha256": "0e231eecc3f87cdc27fe0b3db2c4ab60b96003fb8df334ffc708f8e34c93ac48",
+      "recorded_olean_sha256": "d4c7e850f15aa2eefa25feb1bb10e68ca732fd70c3786a5c484ab326ff27a5cb",
+      "recorded_build_log_sha256": "1f825836712294cf6fcc7d1d241267b5f7f0dc30eedda1cfae8a499a0fd0148c",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LinkedBundleConstructionExists",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinkedBundleConstructionExists.lean",
+      "source_sha256": "75ba4324c8c9d6fb59ae8cd342c75cccc061c7115a5f0f17f5dc05d2711f849b",
+      "recorded_olean_sha256": "a059fdf4a513cd33d7b7c49a1555650678c3ec8b64050b3e882c9c67b3891734",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+      "source_sha256": "61ad7f552b119520fb8bb2512e6270d09e2ad430431d2bb0352ed0a76d65b7b2",
+      "recorded_olean_sha256": "323a5b2b2a7084404ba7c86f73ca72a840eae327dcd9ccc7b2b103635f67cd2a",
+      "recorded_build_log_sha256": "702cdb0e5de73cb25c79ead6829979c2ce04c135f740d3229490e947ccf1362f",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LinkedBundleConstructionExistsStatement",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinkedBundleConstructionExistsStatement.lean",
+      "source_sha256": "1c7a9e1ecc1376578d9d1f968f453e46c6a6373403f1123cd592e61dc0430b2f",
+      "recorded_olean_sha256": "1c4c1a311cd785200dbf0c154e81134c2e24886c90526c5006af532bddb6638a",
+      "recorded_build_log_sha256": "4d86bb23b3c6e0102cca75919467c8dec58582e4e889e460ffc9225d29ed5659",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NonemptyHypsOfPublishedUE",
+      "kind": "patched_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NonemptyHypsOfPublishedUE.lean",
+      "source_sha256": "6d7b9184b881851568240c995f9d09ffcdddc5e30c398037f4d174d174ff969b",
+      "recorded_olean_sha256": "d128fde1b130f71812e23eec31044eeca15cbe7b8a8f6e38128bfe1f90cd1986",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+      "source_sha256": "666e99c18b2c3466c1507bf0afdce7833d8ff10849fa8692106b950311b95b9a",
+      "recorded_olean_sha256": "0ad815eb5d0ecf32289c85b5413c9874fba5b01b7e08352bd7bafd4c98ce8594",
+      "recorded_build_log_sha256": "8cac86155ceef77236755c5e0e8b2902282b7638e7a9909da1001e2764876bf6",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean",
+      "source_sha256": "4c7c2b7350806359e07140db385b977814f458d3331b1a46a6c0857c026ef0bd",
+      "recorded_olean_sha256": "a1215fb74db26ffe864b9c347f14c0e1f79a3e97f77f78dde8e47e0f2d130ec0",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.FockModels.EveryCharacterE",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean",
+      "source_sha256": "e53a39deb4dfdff68aec9c1fae289df60a70e6b268ede5048562b3f2261ae6e9",
+      "recorded_olean_sha256": "6ccd309a4e2506ae53c257ead0f4b679f8812dbd6e13a2ef4a1b08b6120b4ab7",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses",
+      "kind": "patched_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "source_sha256": "40496ffa8b66fba98b89139755a5ce2d554225e808292b4e66a6b4c2f042f527",
+      "recorded_olean_sha256": "0b97879f49d3abd7ba4dd38312a135ebfa6fd4ffac03d57a3fb1e1069e599066",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NotGeoClFalse",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+      "source_sha256": "54dbd62bbacc19db2294f1c41fd28663522acf498a732f9328ed2086b08b9e38",
+      "recorded_olean_sha256": "03bd052b5d918b346882eb9e6e2e6ce6141603ca1067f651e1b0b5d59365ecde",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSelectedRealization",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSelectedRealization.lean",
+      "source_sha256": "8370fc19690243cf55fb9e495b88aadedc481fe79480798d3b8883ad09aac0fc",
+      "recorded_olean_sha256": "ad1275b3e465a2aef0e7bf6e5c0ed85a068e22410191a2909dc904dbea7a08bc",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.GoodEOfBuiltE",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/GoodEOfBuiltE.lean",
+      "source_sha256": "e9ad523a8f01d8afe36797bd247b3497fd6797b39bc112b61e66648bb6f11dd4",
+      "recorded_olean_sha256": "e66404a3bb6aa0534a407198763928b4e5e05435f9850afd5ff9c723bad5c92b",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TopValueVanishingUniform",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/TopValueVanishingUniform.lean",
+      "source_sha256": "e5b2458bba34deac72953038b8c76a23d070a25bc62aed3af065dae6dd93de1e",
+      "recorded_olean_sha256": "edc4ce782f9e8079fdad02bd73e65e385b212feb9d08d96a4845982afd77e547",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemberPreservedLargeGrid",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberPreservedLargeGrid.lean",
+      "source_sha256": "721cc6e66839587aeb0336abb123dda0c6f96a4f8d703384e463e21a0dc07d57",
+      "recorded_olean_sha256": "846265d7978c42879f92b9c62b89468786efc8a6180d6cfa58aeb7a59166406d",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MainTyzTer",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTyzTer.lean",
+      "source_sha256": "25e886bddc4eb9f9049e7e08a0ebabba10ec33010dfb8229b4f1d29523996442",
+      "recorded_olean_sha256": "3e905979895a4ebec76b174c9787f04ea40339ef81a14dddf28005e98b396dcd",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CFinal",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CFinal.lean",
+      "source_sha256": "53c72d83f0f9e917ac29fd1adf2165abb0d307d48e4ba0b4c9568bd881b27d24",
+      "recorded_olean_sha256": "c74bd372946d5cfc3097e2d51639a925cc1283f7a051bc784b8a41b30c0f8943",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OpenFirstParametersOfPrintsUEStatement",
+      "kind": "unmodified_release",
+      "source_path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OpenFirstParametersOfPrintsUEStatement.lean",
+      "source_sha256": "23e3798f8f9f90c2a541f88e30187eef885c205a92bb53565c2461f4722304ab",
+      "recorded_olean_sha256": "252b46e7c69a27005b3b2c149f3ec0772d76951e3e531be6b16188c88212c764",
+      "recorded_build_log_sha256": "26395ad47a49d8ddecb078d924c58b1c22560d63464ca558cc43cf333ccc9496",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    },
+    {
+      "module": "Main",
+      "kind": "unmodified_release",
+      "source_path": "src/Main.lean",
+      "source_sha256": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939",
+      "recorded_olean_sha256": "ce9a2006adda570c7404866ff3ceb4a7341c6c5d8ae7b56b6d8600b4c312d1ab",
+      "recorded_build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit_code": 0,
+      "trust_level": 0,
+      "warnings_as_errors": false
+    }
+  ],
+  "patch_sources": [
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx",
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+      "original_sha256": "b9ba78e313f6c7a601d87a1672429122d7f976a0afdd8bae8e4efed68a7215df",
+      "patched_sha256": "6ef9984924cbb59521dca9a1f07fd1f74ff0c10689558a187b6d6888ab21b163"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NotLamAreShift",
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotLamAreShift.lean",
+      "original_sha256": "acc5c8c8ed2946c1d941a34b94cc04f900a1ec2ebdf4c430107b37073c82e914",
+      "patched_sha256": "27883d625719fde0cf3d4dc71cf75ba27746390cea4478747b6e701af67bbd29"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "original_sha256": "2680131c9999c7f44b5d30b410b7206e1d674f1b40165a7c58ec65700c708998",
+      "patched_sha256": "acbcd3368d08b9d95fea3a2a3551a2488afd772d9a7d47f1afa0e89927e8dabe"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ParMem",
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ParMem.lean",
+      "original_sha256": "f6b93e226c4c5a596624ced8c89f600f46be83f821190d1989071cbae73562f1",
+      "patched_sha256": "327aaa3e48cc3360a3ef6f535ac4a063c3be2abab676514209cbf48a807d3ddb"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.MultW",
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/MultW.lean",
+      "original_sha256": "afb3528c9e4015435f3ed638e9fd4be2b765c5f1b099298383d9e6e8f9da4a03",
+      "patched_sha256": "5739de0c14e2aefb93ba12e5db629f456e1bc93e6dce3f39716ef90caf9d805e"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GKeyFin",
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/GKeyFin.lean",
+      "original_sha256": "c4ae45f65319f09db7be3951bf28477832d343688e13809aaca3a78ee4dfad33",
+      "patched_sha256": "59850ead9390908146028e2ae438e161beafd8c1ff5a3004459c8ac501e0bc9c"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.Prm1",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Prm1.lean",
+      "original_sha256": "c1d3ba89b86a5e8e29274a27baaa7766ad50e103e462d72b835d3c6615d6259e",
+      "patched_sha256": "c813bf7864e2b061676eff854016137f4eba8f9b9155559012ea82b8cab22deb"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusion.lean",
+      "original_sha256": "28da93a35d85267815f63777d2c1da18074723b9b671be259b59d01ab34f1777",
+      "patched_sha256": "f627fed9204715d7d8d418bbe7d252c820dd9e9462ff9f66cdb9b35f419cff28"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusionStatement",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusionStatement.lean",
+      "original_sha256": "78a9b2b02cf31a8e959d706bb8cc15925d0cda5252172ccb05f3f9430c4b6ef6",
+      "patched_sha256": "d52be2d39bddbb87d73e31c4ce1a58bf86daa07ad3786ac870afa22909489ab9"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberEClosing.lean",
+      "original_sha256": "0e1ca0f4bb11d9c5ac9421148418e033727e3712ce53f87e1361c2e0a78f4ecc",
+      "patched_sha256": "4ecaa263cdb704afd043028f13c3ebc6cf4ebe0c9d855508ccf5ada7d40c6bf1"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.LinkOfClosedAtFamily",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LinkOfClosedAtFamily.lean",
+      "original_sha256": "c02daab71ab9b06641e2ee80619d5dcdd8e6f0f979624fa8c3743fefddee8f67",
+      "patched_sha256": "fd3da5ea5a3ea9d350859a2c1c2d80b7f61e76b67ec98892c3ce1437583aa2bb"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkNFam",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LinkNFam.lean",
+      "original_sha256": "bf49ec0e3809178eae0cde620bab3b8c0fd07a0fea5210a928f4519e310665fd",
+      "patched_sha256": "1ea9b4c0bcf2f9bc332e7d76fa59a77421e4911a8cdd3f7d729bdf5c9bee4a80"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OpenFirstParametersOfPublishedUE",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OpenFirstParametersOfPublishedUE.lean",
+      "original_sha256": "966ca2da2b1a41de86fa20ad74545a543e0fdfa263a905a022623fbfe24e382b",
+      "patched_sha256": "c6a11de08804ec112ae2f16ed56e5d6d036357ec2c20ffc0c92103a3f697bd4d"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OpenOrbitOfUnramifiedExponents",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/OpenOrbitOfUnramifiedExponents.lean",
+      "original_sha256": "9fbeb6d441b9a2009da7a1d2cde62729378ede7308bffc0164e5a7de5a07b9e7",
+      "patched_sha256": "78244ff6e062aa37d3dc20227d756754cc0a4db54c8806d47b5d438e46e295c6"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemberBuiltLinkedGeometric",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometric.lean",
+      "original_sha256": "bdf824334a0f95c42a79354605d3e11816f43d65f85c33d69ea617a88172315d",
+      "patched_sha256": "12cc12b9a2fe6dfe80fc14c1a991bb9b6dd4ded3d4a8875af6d7065a22779d72"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemberBuiltLinkedGeometricStatement",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometricStatement.lean",
+      "original_sha256": "2ad28136249ab1a5ceed47458ff708906adea44e91a1263a14853646fa896e35",
+      "patched_sha256": "0e231eecc3f87cdc27fe0b3db2c4ab60b96003fb8df334ffc708f8e34c93ac48"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LinkedBundleConstructionExists",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinkedBundleConstructionExists.lean",
+      "original_sha256": "08c58889b49256bb90a023350609b2aceb50e5d80e902f78a2bafcf463edf25f",
+      "patched_sha256": "75ba4324c8c9d6fb59ae8cd342c75cccc061c7115a5f0f17f5dc05d2711f849b"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+      "original_sha256": "c6351986c54fcaa4dd97d17778a509f06e2a3dfc644df181154db43d4be754e5",
+      "patched_sha256": "61ad7f552b119520fb8bb2512e6270d09e2ad430431d2bb0352ed0a76d65b7b2"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LinkedBundleConstructionExistsStatement",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinkedBundleConstructionExistsStatement.lean",
+      "original_sha256": "d2452406601422fe671da65605e78935a92df4c12ad80ede11f9219a3b81011d",
+      "patched_sha256": "1c7a9e1ecc1376578d9d1f968f453e46c6a6373403f1123cd592e61dc0430b2f"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NonemptyHypsOfPublishedUE",
+      "path": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NonemptyHypsOfPublishedUE.lean",
+      "original_sha256": "5e5b726c75a4cb71c8004b161839d4fc27972ff6aad6aaceebd534e28759e411",
+      "patched_sha256": "6d7b9184b881851568240c995f9d09ffcdddc5e30c398037f4d174d174ff969b"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+      "original_sha256": "8115bc1c4fc9df8eac928acb5f04bc966f0448f4619585d633cd5d1f1614786a",
+      "patched_sha256": "666e99c18b2c3466c1507bf0afdce7833d8ff10849fa8692106b950311b95b9a"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean",
+      "original_sha256": "80ebd1ee514d8a6a7967fe3e87c775148615416906038a046b27ea9436a2cc1f",
+      "patched_sha256": "4c7c2b7350806359e07140db385b977814f458d3331b1a46a6c0857c026ef0bd"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.FockModels.EveryCharacterE",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean",
+      "original_sha256": "87518b975cbf7675d19cc619bf7422c43d7e2f010f6769d2b8ec1b9e852ca6d1",
+      "patched_sha256": "e53a39deb4dfdff68aec9c1fae289df60a70e6b268ede5048562b3f2261ae6e9"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses",
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "original_sha256": "e761e876e3236895eec1b67b5a2118846ddfcc6883eed367ac6cc78523da15f2",
+      "patched_sha256": "40496ffa8b66fba98b89139755a5ce2d554225e808292b4e66a6b4c2f042f527"
+    }
+  ],
+  "build_digest_scope": "Source, object, and build-log digests were checked against the original completed build. Proof sources and patch bytes are shipped. Compiled objects and original build logs are not shipped; their digests identify that recorded build and are not required to match a new build on a different path or platform.",
+  "endpoint_audit": {
+    "log_path": "evidence/logs/EndpointAudit.log",
+    "source_path": "checks/EndpointAudit.lean",
+    "exit_code": 0,
+    "rh_visited_constants": 1487562,
+    "all5_visited_constants": 1487586,
+    "rh_positive_path_lengths": {
+      "GlobalTheory.Mem.Top.Bl.geoOf": 9,
+      "GlobalTheory.Mem.Top.Bl.canonicalKitClass": 9,
+      "ProductionGeoOf.divEx_geoCl_geoOf": 17,
+      "FormsPackage.formsAre": 22,
+      "LatticeSaturation.saturated": 22
+    },
+    "environment_absent": [
+      "GlobalTheory.Mem.Top.Bl.anyGeometry",
+      "GlobalTheory.Mem.Top.Bl.OXModel.oAt_any",
+      "GlobalTheory.Mem.Top.DivRec.divEx_prov",
+      "GlobalTheory.Mem.Top.DivRec.divEx_of_ox",
+      "New.grh"
+    ],
+    "environment_present": [
+      "GlobalTheory.Mem.Top.Bl.geoOf",
+      "GlobalTheory.Mem.Top.Bl.canonicalStFams",
+      "GlobalTheory.Mem.Top.Bl.canonicalKitClass",
+      "ProductionGeoOf.divEx_geoCl_geoOf",
+      "FormsPackage.formsAre",
+      "LatticeSaturation.saturated"
+    ],
+    "forbidden_dependencies": [
+      "EndpointAuditControls.fakeBanned",
+      "GlobalTheory.Mem.Top.Bl.anyGeometry",
+      "GlobalTheory.Mem.Top.Bl.OXModel.oAt_any",
+      "GlobalTheory.Mem.Top.DivRec.divEx_prov",
+      "GlobalTheory.Mem.Top.DivRec.divEx_of_ox",
+      "GlobalTheory.Mem.Top.DivRec.geoOver_stages",
+      "GlobalTheory.Mem.Top.DivRec.exists_divT",
+      "New.grh"
+    ]
+  },
+  "independent_checker": {
+    "log_path": "evidence/logs/con-leche.log",
+    "verdict_path": "evidence/logs/con-leche.verdict",
+    "mode": [
+      "--olean",
+      "--compare",
+      "--verified"
+    ],
+    "solution": "Main",
+    "challenge": "Challenge",
+    "exit_code": 0,
+    "loaded_modules": 186261,
+    "solution_declarations_accepted": 1477666,
+    "challenge_declarations_accepted": 51688
+  },
+  "controls": [
+    {
+      "module": "EndpointAudit",
+      "source_path": "checks/EndpointAudit.lean",
+      "source_sha256": "e3847a0580c8df5ff3359fba136ff8bd08f0093987fd8b7ac47f21cb01567f72",
+      "log_path": "evidence/logs/EndpointAudit.log",
+      "exit_code": 0,
+      "recorded_olean_sha256": "73a90c5525373e7432e61c24e4623178e2db35f72762f154b7dc6573cc3abd01",
+      "trust_level": 0,
+      "warnings_as_errors": false,
+      "compiler_exit_code": 0,
+      "outcome": "audit passed"
+    },
+    {
+      "module": "CustomAxiomControl",
+      "source_path": "checks/CustomAxiomControl.lean",
+      "source_sha256": "f57fdec62838938b832701929c009427d15a37e687c08c00c440c04403c936f2",
+      "log_path": "evidence/logs/CustomAxiomControl.log",
+      "exit_code": 1,
+      "recorded_olean_sha256": null,
+      "trust_level": 0,
+      "warnings_as_errors": false,
+      "compiler_exit_code": 1,
+      "outcome": "compiler rejected the custom axiom through the explicit axiom audit"
+    },
+    {
+      "module": "SorryControl",
+      "source_path": "checks/SorryControl.lean",
+      "source_sha256": "0137e2c741d0bb5f5a27f93816ac04e0a9927af70e51e0429f6281070e82911a",
+      "log_path": "evidence/logs/SorryControl.log",
+      "exit_code": 1,
+      "recorded_olean_sha256": null,
+      "trust_level": 0,
+      "warnings_as_errors": false,
+      "compiler_exit_code": 0,
+      "outcome": "compiler emitted a sorry warning; the build harness rejected it and withheld object promotion"
+    }
+  ],
+  "log_provenance": [
+    {
+      "path": "evidence/logs/con-leche.log",
+      "transformation": "byte-identical",
+      "original_sha256": "437b12872f3e08d9cd54b749ec6c430c9a48da40b03c64f20cd956c16aa9f4ab"
+    },
+    {
+      "path": "evidence/logs/con-leche.verdict",
+      "transformation": "byte-identical",
+      "original_sha256": "4d2679b4c76e271c3504da74c50525ab9239715b290ee7d5996f73cf51974f25"
+    },
+    {
+      "path": "evidence/logs/EndpointAudit.log",
+      "transformation": "byte-identical",
+      "original_sha256": "fdcc50757874f7c3bd15be545697b0e07519e3f6415bb1e1c963602abb2eb997"
+    },
+    {
+      "path": "evidence/logs/CustomAxiomControl.log",
+      "transformation": "Only the diagnostic source pathname was replaced by checks/CustomAxiomControl.lean; diagnostic text and line/column are unchanged.",
+      "original_sha256": "db1fdb5dbebf73ce7148a25dbce2b87b80b04183a3e194bd2e6b4664084afaa9"
+    },
+    {
+      "path": "evidence/logs/SorryControl.log",
+      "transformation": "Only the diagnostic source pathname was replaced by checks/SorryControl.lean; diagnostic text and line/column are unchanged.",
+      "original_sha256": "1f710f6f6b20a078820263dc1fdbbe2e7a21becc2e9858525f392a36493345af"
+    }
+  ],
+  "files": [
+    {
+      "path": "checks/CustomAxiomControl.lean",
+      "sha256": "f57fdec62838938b832701929c009427d15a37e687c08c00c440c04403c936f2",
+      "bytes": 424
+    },
+    {
+      "path": "checks/EndpointAudit.lean",
+      "sha256": "e3847a0580c8df5ff3359fba136ff8bd08f0093987fd8b7ac47f21cb01567f72",
+      "bytes": 6781
+    },
+    {
+      "path": "checks/SorryControl.lean",
+      "sha256": "0137e2c741d0bb5f5a27f93816ac04e0a9927af70e51e0429f6281070e82911a",
+      "bytes": 54
+    },
+    {
+      "path": "evidence/logs/CustomAxiomControl.log",
+      "sha256": "06455860981f81134f392a6fb250d58e166017ed2c5a9dc835ed3362bfc1ccdb",
+      "bytes": 135
+    },
+    {
+      "path": "evidence/logs/EndpointAudit.log",
+      "sha256": "fdcc50757874f7c3bd15be545697b0e07519e3f6415bb1e1c963602abb2eb997",
+      "bytes": 5084
+    },
+    {
+      "path": "evidence/logs/SorryControl.log",
+      "sha256": "fa5bb870cb421711bda12712e4e533e5bef565dee602ddea9c3be0c56ebc0dbb",
+      "bytes": 64
+    },
+    {
+      "path": "evidence/logs/con-leche.log",
+      "sha256": "437b12872f3e08d9cd54b749ec6c430c9a48da40b03c64f20cd956c16aa9f4ab",
+      "bytes": 7939
+    },
+    {
+      "path": "evidence/logs/con-leche.verdict",
+      "sha256": "4d2679b4c76e271c3504da74c50525ab9239715b290ee7d5996f73cf51974f25",
+      "bytes": 40
+    },
+    {
+      "path": "patches/geoof-release.patch",
+      "sha256": "59c73d2266a21bbe2b8b8cbe822534a9149612d9bd4475fc34a19737319c7afd",
+      "bytes": 92177
+    },
+    {
+      "path": "proofs/BoundInputs.lean",
+      "sha256": "eca6a99a9d44bbae6b02adb0ba79312d456cc2e76774f411185a0a84d00f50c4",
+      "bytes": 5451
+    },
+    {
+      "path": "proofs/Boundary.lean",
+      "sha256": "d80f809b94c840a251821cb2fedb53af4af7985b4db384b722af1ca4cb1772ce",
+      "bytes": 2979
+    },
+    {
+      "path": "proofs/CanonicalVdd.lean",
+      "sha256": "d59cb7887cfb5613138b413e584cc997964166508243cdeb029e4f949e8cc049",
+      "bytes": 3706
+    },
+    {
+      "path": "proofs/CanonicalWeber.lean",
+      "sha256": "bd70694c4a2dbd6cdd85c8d44cb4362c8def3cbaca40b86d94297fe608e912ed",
+      "bytes": 2585
+    },
+    {
+      "path": "proofs/Character.lean",
+      "sha256": "65bac765a33549cda83e7459fab5d2809573b9c03a8021dc44499c3bdc28b716",
+      "bytes": 3428
+    },
+    {
+      "path": "proofs/ChartLift.lean",
+      "sha256": "c75425b10c09b49b4e30a7e316d84f30fa5cdb0e4e1fff928683211bdc99cf7f",
+      "bytes": 3880
+    },
+    {
+      "path": "proofs/CompatibleBase.lean",
+      "sha256": "d1dd73f303acdf73d9d4c63aad4eee102e22d75bd9a6639a6951f09166411681",
+      "bytes": 4353
+    },
+    {
+      "path": "proofs/CoreBoundary.lean",
+      "sha256": "5e6c256b1635a361cfd707d7703a388737cae790f7450b632a4ab6802fb91e4e",
+      "bytes": 4033
+    },
+    {
+      "path": "proofs/CoreInputs.lean",
+      "sha256": "cb09cb761a08e9d0aecd107184ecdb80a84183484cbe680560bedf365216b7a5",
+      "bytes": 2386
+    },
+    {
+      "path": "proofs/CoreObstruction.lean",
+      "sha256": "9f986e5bdab40a2a1832e6105c54e770a3e332506539a1191a0f8c804eefbfef",
+      "bytes": 3490
+    },
+    {
+      "path": "proofs/CrossModelLattice.lean",
+      "sha256": "6fb09b604386a9702ad21d775f8909c870220688c2eae6e6ba9451066fd52733",
+      "bytes": 7666
+    },
+    {
+      "path": "proofs/CurveWeber.lean",
+      "sha256": "f01f592dbc48e2db5564e4aeafc91007f429d98b8c181790108acaaf6a2f882b",
+      "bytes": 6296
+    },
+    {
+      "path": "proofs/CuspDescent.lean",
+      "sha256": "e7c0725222b6b6de683bd18b0c97fdaaf1c134fb89650d6c8ab84c0bda5e6dd1",
+      "bytes": 4967
+    },
+    {
+      "path": "proofs/DivisorSource.lean",
+      "sha256": "6dc4f96c7414a1fa80d90072bca7266be4be61d2ff4c3ad986891505355dc066",
+      "bytes": 1593
+    },
+    {
+      "path": "proofs/EveryKey.lean",
+      "sha256": "5a964d72ba6e6e95fdf7bae19d8fcaf600b77ee47084b44bc4144f160eccbdc7",
+      "bytes": 5749
+    },
+    {
+      "path": "proofs/ExactRealization.lean",
+      "sha256": "767a3984368f1b43ea4922428ed8f8f35b97fdf1d941acbe308bddcbb007af0f",
+      "bytes": 1480
+    },
+    {
+      "path": "proofs/ExactSelection.lean",
+      "sha256": "d35bd0b7ba4d4e8559d67c7a772280c73f5a4acc68dd84d34463cf11458eb6bb",
+      "bytes": 5266
+    },
+    {
+      "path": "proofs/FamilyInvariance.lean",
+      "sha256": "bb1dc27e94576b8bef2627377a6587ffb15b55cdfdf26eef2a827035a8e34e0d",
+      "bytes": 1711
+    },
+    {
+      "path": "proofs/FirstRowComparison.lean",
+      "sha256": "21e2164cb0ee35e78c56a576d5789ba639d2d4a4f8aeb5c543a09558b4433d8f",
+      "bytes": 2788
+    },
+    {
+      "path": "proofs/FirstRowCriterion.lean",
+      "sha256": "c9114d067ffc42c23206c19d199c79abffbf33e2f275912ed3646912ae29b0be",
+      "bytes": 3781
+    },
+    {
+      "path": "proofs/FirstRowGeometricSaturation.lean",
+      "sha256": "bebd9fc69510e804bc5544ddaace5a3ecf4a94679564f677a22a1566bb97538f",
+      "bytes": 3577
+    },
+    {
+      "path": "proofs/FirstRowMap.lean",
+      "sha256": "b68ef08090769692368893c3b06e586989ae6d6b5e1cb480a40878e1bcc0f936",
+      "bytes": 10291
+    },
+    {
+      "path": "proofs/FirstRowMatchedFamily.lean",
+      "sha256": "658e92bdb58fc561bf6d8aa3c6503ab5e911493ab9910004d55a43b3f76e7ec6",
+      "bytes": 5935
+    },
+    {
+      "path": "proofs/FirstRowModel.lean",
+      "sha256": "c23a4586e43ca90936db455036ed872f5f8d701f505fe579faedb0327beb4f53",
+      "bytes": 3240
+    },
+    {
+      "path": "proofs/FirstRowObstruction.lean",
+      "sha256": "c981c16b795b74fd22deb6726b9c4b24f6f45dc3cf589e71b56ecfc1e2f55a8e",
+      "bytes": 7282
+    },
+    {
+      "path": "proofs/FirstRowSaturation.lean",
+      "sha256": "1ade1d897d21a757c5e82073fab97b3b61c9749518f5d4d3d934495b84c8f0b8",
+      "bytes": 5110
+    },
+    {
+      "path": "proofs/FirstRowToroidal.lean",
+      "sha256": "46059963918ea2320bdc66a53e27c15b56da0509ee482a6a595c997056e6a26c",
+      "bytes": 894
+    },
+    {
+      "path": "proofs/FirstRowTower.lean",
+      "sha256": "8a47325acbff7bb8f2608c06d3d08b83fffba37c1a1a26533f1e61edf3ffd6b4",
+      "bytes": 2252
+    },
+    {
+      "path": "proofs/FirstRowTransfer.lean",
+      "sha256": "70bbc5b65efda1a9a20cdfc9c3eb2b67c68a33454573e97a17602dc204b6cd4f",
+      "bytes": 3321
+    },
+    {
+      "path": "proofs/FlagRegularity.lean",
+      "sha256": "0495053966395b2642a983b1b41e4de90f3bf55b98b0c178070711fd3ea50deb",
+      "bytes": 2609
+    },
+    {
+      "path": "proofs/FormsAlgebra.lean",
+      "sha256": "a2890b16172a35907bb3658d4804053f7232a50d404ce79032e445f4d5a2070c",
+      "bytes": 18125
+    },
+    {
+      "path": "proofs/FormsBridge.lean",
+      "sha256": "5024f1e5478df3909ec954eb0272827d076f1ae71f35aad4606d61fd5084c0e4",
+      "bytes": 2514
+    },
+    {
+      "path": "proofs/FormsPackage.lean",
+      "sha256": "a8a462e4a92366932a74d12b94b16e824d4f1dcbf62147d4a3de2fed90e046b1",
+      "bytes": 7055
+    },
+    {
+      "path": "proofs/FormsPoints.lean",
+      "sha256": "8160989ab32987ec656457ba47b620b98636409350c77f2c7f0c4fc0866b0488",
+      "bytes": 5881
+    },
+    {
+      "path": "proofs/FrameLift.lean",
+      "sha256": "3bc2974e64761c5a232c997b91b1703dd50a162de3d4ac977af258d4f5cfca98",
+      "bytes": 2225
+    },
+    {
+      "path": "proofs/FullGeometry.lean",
+      "sha256": "468de69eacb7a632993d25aa784e54ec1bbee57ed9359d6228e0fd7ede2885fb",
+      "bytes": 2836
+    },
+    {
+      "path": "proofs/FullSections.lean",
+      "sha256": "f1c4fac6fb74a2962b5d7ce200b902404e105e0cf79e8fa603da9e608224316d",
+      "bytes": 3702
+    },
+    {
+      "path": "proofs/GoodKey.lean",
+      "sha256": "dcd7e846c348d33fdbf025e0108f74b55bd01913ca32a3dd8a0a9b0b40cae4a6",
+      "bytes": 8176
+    },
+    {
+      "path": "proofs/LatticeSaturation.lean",
+      "sha256": "05a0928fa1e8622cffe36dd43e919aae1e30a23ef495bb8cd6721e5ee7ad4af4",
+      "bytes": 10778
+    },
+    {
+      "path": "proofs/LocalKits.lean",
+      "sha256": "45808e92fbad63aea63abddde18ef5bb7fe8168c8861f9aea31e62d8088b532c",
+      "bytes": 4932
+    },
+    {
+      "path": "proofs/ProducerReduction.lean",
+      "sha256": "dd7d7a5a02d46218137b9e5dc281fcc2069653d4adfdf86a62c2ff95959ba758",
+      "bytes": 4005
+    },
+    {
+      "path": "proofs/ProductionFamilies.lean",
+      "sha256": "fd776bfa0d0df10375041f4551eab74b0b4b1ecc7d74039bdefadb7c2af43942",
+      "bytes": 4688
+    },
+    {
+      "path": "proofs/ProductionGeoOf.lean",
+      "sha256": "3ce11a5134b1f22d21f0f61f5593fe90985aa743a9834955db475080b850cfc6",
+      "bytes": 7838
+    },
+    {
+      "path": "proofs/ProductionSpan.lean",
+      "sha256": "eabca0dea4bc98053ffc187b4733c1e4583c97d605fd54851a7f04219a239d96",
+      "bytes": 2816
+    },
+    {
+      "path": "proofs/Provenance.lean",
+      "sha256": "b6a21a451216ae056887c31259d7e6a6986166ab78df3de75f5001cf8ac99f72",
+      "bytes": 12677
+    },
+    {
+      "path": "proofs/RayCriterion.lean",
+      "sha256": "5f9b77cee641ae9e6bb6620655df28606ce31a27b46af168e26fadd03df034ce",
+      "bytes": 7632
+    },
+    {
+      "path": "proofs/Realization.lean",
+      "sha256": "2f3f9b2b9b2aaa189c20620a32649c0570e5f7d16c5330e179ad0f2f3e5b9480",
+      "bytes": 3013
+    },
+    {
+      "path": "proofs/RowSections.lean",
+      "sha256": "26bc837381d5aba9dc984ccb69a485458e494466c30fed97d973a4f1126f1e85",
+      "bytes": 3424
+    },
+    {
+      "path": "proofs/RowTransport.lean",
+      "sha256": "260cb950c34f13d52b2d9c1bd74c1eac623f6f430d97db812ed68349d05e9d5c",
+      "bytes": 3167
+    },
+    {
+      "path": "proofs/ScalarSections.lean",
+      "sha256": "dbb227d17d70710384ead784d1655da96d5b455c0fdd144f3b5fa7a7c76537a9",
+      "bytes": 5009
+    },
+    {
+      "path": "proofs/SectionInverse.lean",
+      "sha256": "462caf356e8a78d7462c0f148f53abfd62f6f42c6bcb419f27e2056fe62560ee",
+      "bytes": 8625
+    },
+    {
+      "path": "proofs/SectionMaps.lean",
+      "sha256": "6f5fd23cea7e0f64c5855b6cf531c9fa03c4e5537e156bf2403d36a394b1929d",
+      "bytes": 12918
+    },
+    {
+      "path": "proofs/SelectedBoundary.lean",
+      "sha256": "04a1aa537df3cd4d5a1080967736e17c5d47969d20dd7581a8534b851761762c",
+      "bytes": 3683
+    },
+    {
+      "path": "proofs/SelectedFields.lean",
+      "sha256": "d3130d62fb87d87fb1f21757260457a7257da4c2a03b287a1af955292d2413da",
+      "bytes": 2920
+    },
+    {
+      "path": "proofs/SelectedRegularity.lean",
+      "sha256": "83b5e08384aef764c0cbd811832b086346f9643b0b58702931674b4321804837",
+      "bytes": 4470
+    },
+    {
+      "path": "proofs/SingleEmbeddingVal.lean",
+      "sha256": "a65e817fac597f8d54d2924571e699e30a991ced0cbd47633adcfb9d121091d8",
+      "bytes": 17349
+    },
+    {
+      "path": "proofs/SingleSpan.lean",
+      "sha256": "19bb26247e86c80da6b95ce39e3874841ce98d2bf7d9042ca29464bf656577eb",
+      "bytes": 5476
+    },
+    {
+      "path": "proofs/SpanBridge.lean",
+      "sha256": "03f9551e908fdf970cd9955645d83ba1906ede1a5598c128a94d01b3847d6487",
+      "bytes": 6249
+    },
+    {
+      "path": "proofs/StageFamily.lean",
+      "sha256": "4c314e8ffc5c45d3cecf52b6d0aaea5a4c5ffa72768802a650d7c472b5cbdcff",
+      "bytes": 3406
+    },
+    {
+      "path": "proofs/ValuationLift.lean",
+      "sha256": "15222f0878aae522a46fa5c8efe659cceca9d978f20d70253978586de4beb27f",
+      "bytes": 5680
+    },
+    {
+      "path": "proofs/WeightBridge.lean",
+      "sha256": "b883fccaa98bf30cf75f56e6315803a7936b4f87eb10377ffb4cabb6420d0bb8",
+      "bytes": 1534
+    }
+  ],
+  "build_exit_code_scope": "Build-harness exit status: compiler errors fail; the harness also converts any sorry diagnostic to failure and withholds object promotion.",
+  "compiler_options": [
+    "-j1",
+    "--trust=0",
+    "--tstack=400000",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-Dpp.unicode.fun=true",
+    "-DmaxHeartbeats=4000000"
+  ],
+  "proof_additional_compiler_options": [
+    "-DwarningAsError=true"
+  ]
+}
