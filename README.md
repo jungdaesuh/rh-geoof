@@ -8,6 +8,8 @@ Alpöge’s original release defined `anyGeometry` to return `True` for every in
 - The geometric family meets the release’s modular-forms specification. This includes matching test points, values of the forms at those points under the specified valuations, and the integral lattice of forms. [Forms package](proofs/FormsPackage.lean)
 - The production rows admit a divisor satisfying `geoOf canonicalKitClass`. The patch applies this result where the original proof selected a divisor. [Divisor construction](proofs/ProductionGeoOf.lean) · [Release patch](patches/geoof-release.patch)
 
+The original choice of divisor fails `geoOf` for every row. Its model treats every divisor as having nonnegative degree on every curve, but the negative hyperplane on the projective line has degree −1. Installing the prescribed surface data leaves this obstruction in place. [Original witness counterexample](checks/OriginalWitnessCounterexample.lean)
+
 ## Recorded verification
 
 Lean 4.33.1 compiled 94 modules at trust level zero. These comprised the 24 changed release modules, 61 proof modules and nine unchanged modules rebuilt against the patch, including `Main`. The run reused pinned compiled dependencies for the rest of the release.
@@ -50,6 +52,14 @@ For a full source build and Lean audit, choose a new output directory. The scrip
 ```sh
 python3 scripts/replay.py --original "$work/upstream" --dependencies "$work/dependencies" \
   --work "$work/replay" --lean "$lean_root/bin/lean"
+```
+
+After the build, check the counterexample separately and print the axioms used by its four conclusions.
+
+```sh
+witness="$PWD/checks/OriginalWitnessCounterexample.lean"
+(cd "$work/replay/project" && "$lean_root/bin/lake" --packages="$work/replay/dependency-overrides.json" \
+  --no-cache env "$lean_root/bin/lean" --trust=0 -DwarningAsError=true "$witness")
 ```
 
 For the independent comparison against the original challenge, follow the checker guide after the build completes. The distributed verdict comes from the recorded 94-module rebuild. During packaging we assembled the pinned sources, reproduced the trusted challenge export and ran a negative control. The checker rejected a solution that used the right theorem names but gave them the statement `True`. A full build from clean dependency sources and a repeat of the five-theorem check on that build remain untested. [Source build details](scripts/replay-build.md) · [Independent checker instructions](checks/challenge/README.md)

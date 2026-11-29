@@ -16,6 +16,7 @@ import sys
 import tempfile
 
 RECEIPT_SHA256 = "2c68fd1eab5d7a8cfe498c96ecc20cb47472937f6d80f281b00d8380493e22b4"
+COUNTEREXAMPLE_SHA256 = "6e1949240b316286da0b4a61eb68dabe75bdfde89c2427856ef965e008b67357"
 BASE_COMMIT = "40e56bab026552e089d7afcfeff08d2defb9c005"
 ENDPOINTS = (
     "riemannHypothesis",
@@ -167,10 +168,15 @@ def verify(root, release_src=None):
         data = safe_path(root, item["path"]).read_bytes()
         require(len(data) == item["bytes"] and digest(data) == item["sha256"],
                 "shipped byte digest differs: " + item["path"])
+    # This later check has its own digest. The original build receipt stays pinned.
+    counterexample = "checks/OriginalWitnessCounterexample.lean"
+    require(digest(safe_path(root, counterexample).read_bytes()) == COUNTEREXAMPLE_SHA256,
+            "original witness counterexample source differs")
+    payload_names = {*names, counterexample}
     for directory in ("proofs", "checks", "patches", "evidence/logs"):
         candidates = (root / directory).glob("*.lean") if directory == "checks" else (root / directory).rglob("*")
         actual = {p.relative_to(root).as_posix() for p in candidates if p.is_file()}
-        expected = {x for x in names if x.startswith(directory + "/")}
+        expected = {x for x in payload_names if x.startswith(directory + "/")}
         require(actual == expected, "unexpected or missing payload files under " + directory)
     builds = receipt["builds"]
     require(len({x["module"] for x in builds}) == 94, "duplicate/missing build modules")
@@ -232,6 +238,7 @@ def main():
     require(bool(args.checker_log) == bool(args.checker_verdict), "supply both checker log and verdict")
     verify(args.root.resolve(), args.release_src.resolve() if args.release_src else None)
     print("PASS: 70 shipped files match recorded inputs; 94 build digest records are consistent.")
+    print("PASS: the separately checked original witness counterexample matches its source digest.")
     print("PASS: recorded five-endpoint checker verdict, axiom audit, dependency paths, and rejection controls.")
     if args.release_src:
         print("PASS: 24 patched source digests reconstructed from originals; 9 unmodified rebuild sources match.")
