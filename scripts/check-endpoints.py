@@ -171,7 +171,7 @@ def main():
         shutil.copyfile(CHALLENGE / name, src / name)
     core = lean.parent.parent / 'lib/lean'
     trusted_path = ':'.join(map(str, [trusted, *dependencies, core]))
-    solution_path = ':'.join(map(str, [solution, *dependencies, core])) if solution else None
+    solution_path = str(solution) if solution else None
     environment = {'HOME': '/tmp', 'PATH': str(lean.parent) + ':/usr/bin:/bin', 'LANG': 'C.UTF-8',
                    'LEAN_SYSROOT': str(lean.parent.parent),
                    'LEAN_PATH': trusted_path, 'LEAN_ABORT_ON_PANIC': '1', 'LEAN_NUM_THREADS': '1',
